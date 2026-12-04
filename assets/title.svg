@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 132" role="img" aria-labelledby="title description">
-  <title id="title">Hi, I'm Chen Feng</title>
+  <title id="title">Hi, I'm Feng Chen</title>
   <desc id="description">LLM Security, AI Agents, Secure AI Infrastructure, and Robotics</desc>
   <style>
     .name {
@@ -30,7 +30,7 @@
       .line-1 { opacity: 1; }
     }
   </style>
-  <text class="name" x="500" y="51" text-anchor="middle">Hi, I'm Chen Feng 👋</text>
+  <text class="name" x="500" y="51" text-anchor="middle">Hi, I'm Feng Chen 👋</text>
   <g text-anchor="middle">
     <text class="focus line-1" x="500" y="101">LLM SECURITY</text>
     <text class="focus line-2" x="500" y="101">AI AGENTS</text>
