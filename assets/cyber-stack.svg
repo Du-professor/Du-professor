@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-labelledby="stk-title">
+  <title id="stk-title">Engineering Telemetry &amp; Stack — Cyberpunk HUD</title>
+  <defs>
+    <linearGradient id="stkBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060814"/>
+      <stop offset="100%" stop-color="#0B1226"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: "JetBrains Mono", "Fira Code", Consolas, "Courier New", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect width="1200" height="240" rx="16" fill="url(#stkBg)"/>
+  <rect x="12" y="12" width="1176" height="216" rx="12" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="40" class="mono" font-size="14" font-weight="700" fill="#00F0FF" letter-spacing="1.4">// ENGINEERING_TOOLKIT_BUS</text>
+
+  <!-- Bus 1 -->
+  <g transform="translate(36, 56)">
+    <rect width="264" height="154" rx="10" fill="#0A1022" stroke="#FF2A85" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="18" y="30" class="mono" font-size="12" font-weight="700" fill="#FF2A85">BUS_01 // AI SECURITY</text>
+    <line x1="18" y1="42" x2="246" y2="42" stroke="#1E293B" stroke-width="1"/>
+    <text x="18" y="70" class="mono" font-size="13" fill="#F8FAFC">ONNX Runtime · BERT</text>
+    <text x="18" y="96" class="mono" font-size="13" fill="#CBD5E1">Casbin RBAC · Fernet</text>
+    <text x="18" y="122" class="mono" font-size="13" fill="#94A3B8">Trivy · Gitleaks · SBOM</text>
+  </g>
+
+  <!-- Bus 2 -->
+  <g transform="translate(324, 56)">
+    <rect width="264" height="154" rx="10" fill="#0A1022" stroke="#00F0FF" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="18" y="30" class="mono" font-size="12" font-weight="700" fill="#00F0FF">BUS_02 // AGENT &amp; RAG</text>
+    <line x1="18" y1="42" x2="246" y2="42" stroke="#1E293B" stroke-width="1"/>
+    <text x="18" y="70" class="mono" font-size="13" fill="#F8FAFC">LangGraph · MCP</text>
+    <text x="18" y="96" class="mono" font-size="13" fill="#CBD5E1">Qdrant · pgvector</text>
+    <text x="18" y="122" class="mono" font-size="13" fill="#94A3B8">SKILL.md · Ollama</text>
+  </g>
+
+  <!-- Bus 3 -->
+  <g transform="translate(612, 56)">
+    <rect width="264" height="154" rx="10" fill="#0A1022" stroke="#BD00FF" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="18" y="30" class="mono" font-size="12" font-weight="700" fill="#D8B4FE">BUS_03 // FULL-STACK</text>
+    <line x1="18" y1="42" x2="246" y2="42" stroke="#1E293B" stroke-width="1"/>
+    <text x="18" y="70" class="mono" font-size="13" fill="#F8FAFC">Python 3.12 · Go 1.26</text>
+    <text x="18" y="96" class="mono" font-size="13" fill="#CBD5E1">FastAPI · Vue 3 · TS</text>
+    <text x="18" y="122" class="mono" font-size="13" fill="#94A3B8">Docker · GH Actions CI</text>
+  </g>
+
+  <!-- Bus 4 -->
+  <g transform="translate(900, 56)">
+    <rect width="264" height="154" rx="10" fill="#0A1022" stroke="#00FFA3" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="18" y="30" class="mono" font-size="12" font-weight="700" fill="#00FFA3">BUS_04 // ROBOTICS</text>
+    <line x1="18" y1="42" x2="246" y2="42" stroke="#1E293B" stroke-width="1"/>
+    <text x="18" y="70" class="mono" font-size="13" fill="#F8FAFC">C++ · ROS 2 Humble</text>
+    <text x="18" y="96" class="mono" font-size="13" fill="#CBD5E1">ORB-SLAM3 · RealSense</text>
+    <text x="18" y="122" class="mono" font-size="13" fill="#94A3B8">CUDA · OpenCV · Linux</text>
+  </g>
+</svg>

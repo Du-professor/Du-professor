@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" role="img" aria-label="Cyberpunk Circuit Divider">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#00F0FF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#BD00FF" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#FF2A85" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FF2A85" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="12" x2="1180" y2="12" stroke="url(#divGrad)" stroke-width="2"/>
+  <polygon points="600,4 608,12 600,20 592,12" fill="#060814" stroke="#00F0FF" stroke-width="2"/>
+  <circle cx="300" cy="12" r="3" fill="#00F0FF"/>
+  <circle cx="900" cy="12" r="3" fill="#FF2A85"/>
+</svg>
