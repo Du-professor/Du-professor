@@ -16,8 +16,6 @@
 - 🧩 **Auditable AI skills** — 沉淀可复用、可审查、可下载的 AI Skills 与自动化工作流。
 - 🤖 **Robotic perception** — 探索 ROS 2、视觉 SLAM、占据栅格建图与 GPU 加速机器人系统。
 
-I care about secure defaults, offline deployment, reproducible builds, and documentation that makes complex systems easier to adopt.
-
 ## Featured work / 精选项目
 
 | Project | What it delivers | Core stack |
