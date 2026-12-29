@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="169" height="146" viewBox="0 0 169 146" role="img" aria-labelledby="t">
+<title id="t">LLM Guard Agent · 面向 OpenAI 兼容应用的本地安全网关</title>
+<style>
+:root{--ink:#161619;--paper:#ffffff;--pale:#f5f5f7;--muted:#60636b;--rule:#dedee2;--link:#0066c6;--secondary:#36383e;--icon:#343d4d;--deep:#252c35;--accent:#8c95a3;color:var(--ink)}
+@media(prefers-color-scheme:dark){:root{--ink:#f0f4fa;--paper:#1c2128;--pale:#161b22;--muted:#a8b1be;--rule:#30363d;--link:#79b8ff;--secondary:#d1d8e3;--icon:#ecf2ff;--deep:#9ca8bc;--accent:#eef3fa}}
+@media(prefers-reduced-motion:reduce){.moving{display:none}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Inter","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+</style>
+<rect width="169" height="146" fill="var(--pale)"/>
+<path d="M12 .5H157" stroke="var(--rule)"/>
+<svg x="62.5" y="25" width="44" height="44" viewBox="0 0 32 32" fill="none" stroke="var(--icon)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+<path fill="currentColor" fill-opacity=".08" d="M16 3.5L26 7.5v8.2c0 6.2-4.2 10.6-10 12.8-5.8-2.2-10-6.6-10-12.8V7.5L16 3.5Z"/>
+           <path fill="var(--paper)" d="M16 4.8l8.8 3.5v7.2c0 5.3-3.6 9.2-8.8 11.2-5.2-2-8.8-5.9-8.8-11.2V8.3L16 4.8Z"/>
+           <path d="M11.8 15.8l2.9 3 5.5-5.8"/>
+</svg>
+<text x="84.5" y="96" text-anchor="middle" fill="var(--ink)" font-size="15.5" font-weight="600">安全网关</text>
+<text x="84.5" y="118" text-anchor="middle" fill="var(--muted)" font-size="12" font-weight="400">LLM Guard Agent</text>
+</svg>

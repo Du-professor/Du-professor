@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="169" height="146" viewBox="0 0 169 146" role="img" aria-labelledby="t">
+<title id="t">AI Skills Collection · 10 套可复用可审查的 SKILL.md 作品集</title>
+<style>
+:root{--ink:#161619;--paper:#ffffff;--pale:#f5f5f7;--muted:#60636b;--rule:#dedee2;--link:#0066c6;--secondary:#36383e;--icon:#343d4d;--deep:#252c35;--accent:#8c95a3;color:var(--ink)}
+@media(prefers-color-scheme:dark){:root{--ink:#f0f4fa;--paper:#1c2128;--pale:#161b22;--muted:#a8b1be;--rule:#30363d;--link:#79b8ff;--secondary:#d1d8e3;--icon:#ecf2ff;--deep:#9ca8bc;--accent:#eef3fa}}
+@media(prefers-reduced-motion:reduce){.moving{display:none}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Inter","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+</style>
+<rect width="169" height="146" fill="var(--pale)"/>
+<path d="M12 .5H157" stroke="var(--rule)"/>
+<svg x="62.5" y="25" width="44" height="44" viewBox="0 0 32 32" fill="none" stroke="var(--icon)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+<rect x="5" y="5" width="9" height="9" rx="2" fill="var(--paper)"/>
+           <rect x="18" y="5" width="9" height="9" rx="2" fill="currentColor" fill-opacity=".1"/>
+           <rect x="5" y="18" width="9" height="9" rx="2" fill="currentColor" fill-opacity=".1"/>
+           <rect x="18" y="18" width="9" height="9" rx="2" fill="var(--paper)"/>
+           <path d="M9.5 8v3M8 9.5h3M22.5 21v3M21 22.5h3"/>
+</svg>
+<text x="84.5" y="96" text-anchor="middle" fill="var(--ink)" font-size="15.5" font-weight="600">技能合集</text>
+<text x="84.5" y="118" text-anchor="middle" fill="var(--muted)" font-size="12" font-weight="400">AI Skills</text>
+</svg>

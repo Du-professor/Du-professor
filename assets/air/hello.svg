@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="308" viewBox="0 0 846 308" role="img" aria-labelledby="heading">
+<title id="heading">Hello, Feng Chen · Du-professor · AI Security, Enterprise RAG, Agents &amp; Robotics</title>
+<style>
+:root{--ink:#161619;--paper:#ffffff;--pale:#f5f5f7;--muted:#60636b;--rule:#dedee2;--link:#0066c6;--secondary:#36383e;--icon:#343d4d;--deep:#252c35;--accent:#8c95a3;color:var(--ink)}
+@media(prefers-color-scheme:dark){:root{--ink:#f0f4fa;--paper:#1c2128;--pale:#161b22;--muted:#a8b1be;--rule:#30363d;--link:#79b8ff;--secondary:#d1d8e3;--icon:#ecf2ff;--deep:#9ca8bc;--accent:#eef3fa}}
+@media(prefers-reduced-motion:reduce){.moving{display:none}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Inter","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+</style>
+<defs>
+  <radialGradient id="softPool" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="var(--deep)" stop-opacity="0.11"/>
+    <stop offset="55%" stop-color="var(--deep)" stop-opacity="0.04"/>
+    <stop offset="100%" stop-color="var(--deep)" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="sphereFill" x1="0.2" y1="0.1" x2="0.85" y2="0.9">
+    <stop offset="0%" stop-color="var(--paper)" stop-opacity="0.65"/>
+    <stop offset="60%" stop-color="var(--pale)" stop-opacity="0.25"/>
+    <stop offset="100%" stop-color="var(--deep)" stop-opacity="0.08"/>
+  </linearGradient>
+  <path id="orbitPath" d="M 526 178 A 146 44 -16 1 1 810 130 A 146 44 -16 1 1 526 178"/>
+</defs>
+<rect width="846" height="308" fill="var(--pale)"/>
+
+<!-- Subtle soft shadow pool & wireframe sculpture -->
+<ellipse cx="668" cy="262" rx="116" ry="18" fill="url(#softPool)"/>
+<circle cx="668" cy="154" r="106" fill="url(#sphereFill)" stroke="var(--rule)" stroke-width="1"/>
+<g transform="rotate(-14 668 154)">
+<ellipse cx="668" cy="239.4" rx="56.0" ry="15.7" fill="none" stroke="var(--deep)" stroke-opacity="0.13" stroke-width="1"/>
+<ellipse cx="668" cy="210.5" rx="91.7" ry="25.7" fill="none" stroke="var(--deep)" stroke-opacity="0.18" stroke-width="1"/>
+<ellipse cx="668" cy="174.5" rx="109.6" ry="30.7" fill="none" stroke="var(--deep)" stroke-opacity="0.22" stroke-width="1"/>
+<ellipse cx="668" cy="133.5" rx="109.6" ry="30.7" fill="none" stroke="var(--deep)" stroke-opacity="0.22" stroke-width="1"/>
+<ellipse cx="668" cy="97.5" rx="91.7" ry="25.7" fill="none" stroke="var(--deep)" stroke-opacity="0.18" stroke-width="1"/>
+<ellipse cx="668" cy="68.6" rx="56.0" ry="15.7" fill="none" stroke="var(--deep)" stroke-opacity="0.13" stroke-width="1"/>
+<ellipse cx="668" cy="154" rx="112.0" ry="103.0" fill="none" stroke="var(--deep)" stroke-opacity="0.14" stroke-width="1"/>
+<ellipse cx="668" cy="154" rx="97.0" ry="103.0" fill="none" stroke="var(--deep)" stroke-opacity="0.21" stroke-width="1"/>
+<ellipse cx="668" cy="154" rx="56.0" ry="103.0" fill="none" stroke="var(--deep)" stroke-opacity="0.26" stroke-width="1"/>
+<ellipse cx="668" cy="154" rx="56.0" ry="103.0" fill="none" stroke="var(--deep)" stroke-opacity="0.26" stroke-width="1"/>
+<ellipse cx="668" cy="154" rx="97.0" ry="103.0" fill="none" stroke="var(--deep)" stroke-opacity="0.21" stroke-width="1"/>
+</g>
+<use href="#orbitPath" fill="none" stroke="var(--accent)" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle class="moving" r="3.6" fill="var(--ink)" fill-opacity="0.85">
+  <animateMotion dur="14s" repeatCount="indefinite"><mpath href="#orbitPath"/></animateMotion>
+</circle>
+<circle class="moving" r="7.5" fill="var(--accent)" fill-opacity="0.22">
+  <animateMotion dur="14s" repeatCount="indefinite"><mpath href="#orbitPath"/></animateMotion>
+</circle>
+
+<!-- Left editorial typography -->
+<text x="48" y="106" fill="var(--muted)" font-size="14" font-weight="500" letter-spacing="0.4">DU-PROFESSOR · 0xZTB · LA</text>
+<text x="46" y="158" fill="var(--ink)" font-size="44" font-weight="700" letter-spacing="-1.2">Hello, Feng Chen.</text>
+<text x="48" y="198" fill="var(--secondary)" font-size="17" font-weight="500">AI Security &amp; Agent Systems Engineer</text>
+<line x1="48" y1="220" x2="108" y2="220" stroke="var(--rule)" stroke-width="1.5"/>
+<text x="48" y="248" fill="var(--muted)" font-size="14">LLM 安全网关  ·  企业级可追溯 RAG  ·  可审计 Skills  ·  ROS 2 视觉建图</text>
+</svg>
